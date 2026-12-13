@@ -1,0 +1,42 @@
+# Справочник регионов hh: 113 = Россия, 78 = Самара (проверено через /areas).
+# work_format: REMOTE | ON_SITE | HYBRID; employment_form: FULL | PART | PROJECT | SIDE_JOB
+# (значения сверены с /dictionaries).
+defaults:
+  search:
+    - {area: "113", work_format: REMOTE}   # удалёнка по России
+    - {area: "78"}                         # любой формат в Самаре
+  period_days: 14
+
+profiles:
+  backend:
+    title: "Python-разработчик"
+    resume_file: resumes/1_Python_Backend_разработчик.txt
+    queries: ["Python backend", "FastAPI", "Python developer"]
+    employment_form: [FULL]
+    min_salary: 80000
+    skills: {python: 10, fastapi: 8, sqlalchemy: 6, postgresql: 6, docker: 4, redis: 3, celery: 3, git: 2}
+    stop_words: ["1С", "php", "стажировка"]
+  engineer:
+    title: "Инженер-программист Python"
+    resume_file: resumes/2_Инженер-программист_Python_PyQt.txt
+    queries: ["PyQt", "автоматизация измерений", "испытательный стенд", "программно-аппаратный комплекс", "PyVISA", "GPIB", "АСУ ТП Python"]
+    employment_form: [FULL]
+    min_salary: 70000
+    skills: {python: 10, pyqt: 8, pyvisa: 7, gpib: 5, scpi: 4, modbus: 4, "асу тп": 4}
+    stop_words: ["1С", "php"]
+  support:
+    title: "Инженер технической поддержки L2/L3"
+    resume_file: resumes/3_Инженер_техподдержки_L2-L3.txt
+    queries: ["поддержка L2 SQL", "инженер сопровождения", "инженер внедрения"]
+    employment_form: [FULL]
+    min_salary: 60000
+    skills: {sql: 8, linux: 6, python: 5, postgresql: 5, jira: 3, "rest api": 3}
+    stop_words: ["холодные звонки", "продажи"]
+  parttime:
+    title: "Python-разработчик, проектная работа"
+    resume_file: resumes/4_Подработка_Python-разработчик.txt
+    queries: ["Python разработчик", "Python"]
+    employment_form: [PART, PROJECT, SIDE_JOB]
+    min_salary: 0
+    skills: {python: 10, fastapi: 6, telegram: 4, парсинг: 4, django: 3}
+    stop_words: ["1С"]

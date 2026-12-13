@@ -1,0 +1,44 @@
+x-app: &app
+  build: .
+  env_file: .env
+  volumes:
+    - ./resumes:/srv/resumes:ro
+    - ./profiles.yaml:/srv/profiles.yaml:ro
+  depends_on:
+    postgres: {condition: service_healthy}
+    redis: {condition: service_started}
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    env_file: .env
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 3s
+      retries: 20
+  redis:
+    image: redis:7-alpine
+  migrate:
+    <<: *app
+    command: alembic upgrade head
+    restart: "no"
+  web:
+    <<: *app
+    command: uvicorn app.web.main:app --host 0.0.0.0 --port 8000
+    ports: ["8000:8000"]
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+  worker:
+    <<: *app
+    command: celery -A app.tasks.celery_app worker -l info -c 1
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+  beat:
+    <<: *app
+    command: celery -A app.tasks.celery_app beat -l info
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+
+volumes:
+  pgdata:
