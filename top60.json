@@ -1,0 +1,542 @@
+[
+ {
+  "score": 100,
+  "hh_id": "140337136",
+  "name": "Автор студенческих работ (программирование)",
+  "employer": "Платформа Персонализированного Обучения",
+  "salary_from": 40000,
+  "salary_to": 80000,
+  "url": "https://hh.ru/vacancy/140337136?tech_source=api"
+ },
+ {
+  "score": 98,
+  "hh_id": "139494924",
+  "name": "Backend-разработчик (Python/FastAPI)",
+  "employer": "Глушкова Ксения Евгеньевна",
+  "salary_from": null,
+  "salary_to": 150000,
+  "url": "https://hh.ru/vacancy/139494924?tech_source=api"
+ },
+ {
+  "score": 89,
+  "hh_id": "140114980",
+  "name": "Backend-разработчик Python с опытом React – Middle / Middle+",
+  "employer": "Интеллектуальные Стройрешения",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140114980?tech_source=api"
+ },
+ {
+  "score": 79,
+  "hh_id": "140112643",
+  "name": "Middle Backend-разработчик (Python, FastAPI)",
+  "employer": "Алабуга, ОЭЗ ППТ",
+  "salary_from": 157500,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140112643?tech_source=api"
+ },
+ {
+  "score": 74,
+  "hh_id": "136084932",
+  "name": "Python developer",
+  "employer": "eXpress",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/136084932?tech_source=api"
+ },
+ {
+  "score": 71,
+  "hh_id": "139849148",
+  "name": "Senior Full-Stack Developer (IoT / Real-Time Systems)",
+  "employer": "Кулонспецкомплект",
+  "salary_from": 170000,
+  "salary_to": 270000,
+  "url": "https://hh.ru/vacancy/139849148?tech_source=api"
+ },
+ {
+  "score": 71,
+  "hh_id": "139927999",
+  "name": "Python-разработчик",
+  "employer": "Квазар",
+  "salary_from": null,
+  "salary_to": 200000,
+  "url": "https://hh.ru/vacancy/139927999?tech_source=api"
+ },
+ {
+  "score": 71,
+  "hh_id": "140112806",
+  "name": "Инженер‑программист встраиваемых систем",
+  "employer": "Алабуга, ОЭЗ ППТ",
+  "salary_from": 277500,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140112806?tech_source=api"
+ },
+ {
+  "score": 69,
+  "hh_id": "139559473",
+  "name": "Python backend-разработчик (AI voice agents)",
+  "employer": "Альвента",
+  "salary_from": 80000,
+  "salary_to": 120000,
+  "url": "https://hh.ru/vacancy/139559473?tech_source=api"
+ },
+ {
+  "score": 67,
+  "hh_id": "140116365",
+  "name": "Ведущий системный аналитик",
+  "employer": "Моринтех",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140116365?tech_source=api"
+ },
+ {
+  "score": 65,
+  "hh_id": "140373463",
+  "name": "Python/backend разработчик",
+  "employer": "Электрострой",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140373463?tech_source=api"
+ },
+ {
+  "score": 65,
+  "hh_id": "139260077",
+  "name": "Python-разработчик",
+  "employer": "АФЛТ-Системс",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/139260077?tech_source=api"
+ },
+ {
+  "score": 64,
+  "hh_id": "140232371",
+  "name": "Python-разработчик",
+  "employer": "Лоция",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140232371?tech_source=api"
+ },
+ {
+  "score": 63,
+  "hh_id": "139833564",
+  "name": "Middle/Middle+ Python разработчик (Django/FastAPI)",
+  "employer": "evrone.ru",
+  "salary_from": 150000,
+  "salary_to": 230000,
+  "url": "https://hh.ru/vacancy/139833564?tech_source=api"
+ },
+ {
+  "score": 62,
+  "hh_id": "140254900",
+  "name": "Руководитель команды разработки (Python/Django)",
+  "employer": "Х5",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140254900?tech_source=api"
+ },
+ {
+  "score": 61,
+  "hh_id": "140027925",
+  "name": "Python Backend Developer",
+  "employer": "Miles&Miles",
+  "salary_from": null,
+  "salary_to": 240000,
+  "url": "https://hh.ru/vacancy/140027925?tech_source=api"
+ },
+ {
+  "score": 57,
+  "hh_id": "140016772",
+  "name": "Software Architect (Python)",
+  "employer": "Nepsell",
+  "salary_from": 400000,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140016772?tech_source=api"
+ },
+ {
+  "score": 57,
+  "hh_id": "139989283",
+  "name": "Старший программист-разработчик (Python/Django) / Senior back-end developer",
+  "employer": "CATAPULTO.RU",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/139989283?tech_source=api"
+ },
+ {
+  "score": 57,
+  "hh_id": "140231250",
+  "name": "Full-stack Engineer (AI-Native / Vibe Coding)",
+  "employer": "Дивергент",
+  "salary_from": null,
+  "salary_to": 130000,
+  "url": "https://hh.ru/vacancy/140231250?tech_source=api"
+ },
+ {
+  "score": 55,
+  "hh_id": "140129461",
+  "name": "Senior Python Developer",
+  "employer": "Таймвэб.Клауд",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140129461?tech_source=api"
+ },
+ {
+  "score": 52,
+  "hh_id": "139738056",
+  "name": "Senior Data Engineer / DWH",
+  "employer": "Smartis",
+  "salary_from": 300000,
+  "salary_to": 350000,
+  "url": "https://hh.ru/vacancy/139738056?tech_source=api"
+ },
+ {
+  "score": 52,
+  "hh_id": "140074756",
+  "name": "ML DevOps / MLOps Engineer (LLM, on-premise)",
+  "employer": "Аспирити",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140074756?tech_source=api"
+ },
+ {
+  "score": 51,
+  "hh_id": "139584287",
+  "name": "Middle Backend-разработчик (Python/Django)",
+  "employer": "ТЛ Групп",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/139584287?tech_source=api"
+ },
+ {
+  "score": 51,
+  "hh_id": "139535024",
+  "name": "Python Backend Developer",
+  "employer": "Ваш инвестор",
+  "salary_from": null,
+  "salary_to": 250000,
+  "url": "https://hh.ru/vacancy/139535024?tech_source=api"
+ },
+ {
+  "score": 51,
+  "hh_id": "139193440",
+  "name": "Fullstack-разработчик (AI-first, vibe coding)",
+  "employer": "Т Плюс",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/139193440?tech_source=api"
+ },
+ {
+  "score": 50,
+  "hh_id": "140205714",
+  "name": "Data Engineer",
+  "employer": "IT-Implant",
+  "salary_from": 200000,
+  "salary_to": 270000,
+  "url": "https://hh.ru/vacancy/140205714?tech_source=api"
+ },
+ {
+  "score": 50,
+  "hh_id": "139363612",
+  "name": "Python-разработчик",
+  "employer": "БАЗИС",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/139363612?tech_source=api"
+ },
+ {
+  "score": 48,
+  "hh_id": "140288949",
+  "name": "QA Auto Python специалист",
+  "employer": "Клируэй Текнолоджис",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140288949?tech_source=api"
+ },
+ {
+  "score": 48,
+  "hh_id": "140301264",
+  "name": "Data Scientist (Разработчик скоринговых моделей)",
+  "employer": "АйтиСФ",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140301264?tech_source=api"
+ },
+ {
+  "score": 48,
+  "hh_id": "140375039",
+  "name": "Senior Python-разработчик в команду ETA/RTA",
+  "employer": "2ГИС",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140375039?tech_source=api"
+ },
+ {
+  "score": 48,
+  "hh_id": "139254723",
+  "name": "Системный архитектор (Python & Go)",
+  "employer": "START",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/139254723?tech_source=api"
+ },
+ {
+  "score": 48,
+  "hh_id": "140028505",
+  "name": "Python-разработчик (Airflow) — стажёр / junior",
+  "employer": "SWiP",
+  "salary_from": null,
+  "salary_to": 80000,
+  "url": "https://hh.ru/vacancy/140028505?tech_source=api"
+ },
+ {
+  "score": 46,
+  "hh_id": "134583271",
+  "name": "Senior Python Developer",
+  "employer": "Тензор",
+  "salary_from": 250000,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/134583271?tech_source=api"
+ },
+ {
+  "score": 46,
+  "hh_id": "131793092",
+  "name": "Senior Python Developer",
+  "employer": "Тензор",
+  "salary_from": 250000,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/131793092?tech_source=api"
+ },
+ {
+  "score": 46,
+  "hh_id": "139210530",
+  "name": "Senior Python Developer",
+  "employer": "Тензор",
+  "salary_from": 250000,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/139210530?tech_source=api"
+ },
+ {
+  "score": 46,
+  "hh_id": "139965796",
+  "name": "Fullstack Developer",
+  "employer": "Кью Лид",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/139965796?tech_source=api"
+ },
+ {
+  "score": 46,
+  "hh_id": "140409518",
+  "name": "Python разработчик",
+  "employer": "Лига Цифровой Экономики",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140409518?tech_source=api"
+ },
+ {
+  "score": 46,
+  "hh_id": "140285424",
+  "name": "Fullstack-разработчик",
+  "employer": "Staffberry",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140285424?tech_source=api"
+ },
+ {
+  "score": 46,
+  "hh_id": "140285410",
+  "name": "Fullstack-инженер",
+  "employer": "Staffberry",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140285410?tech_source=api"
+ },
+ {
+  "score": 45,
+  "hh_id": "140407811",
+  "name": "QA Engineer (manual+auto)",
+  "employer": "Стратосфера",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140407811?tech_source=api"
+ },
+ {
+  "score": 45,
+  "hh_id": "140218759",
+  "name": "ML-инженер (LLM / NLP)",
+  "employer": "Your CodeReview",
+  "salary_from": 140000,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140218759?tech_source=api"
+ },
+ {
+  "score": 45,
+  "hh_id": "140044879",
+  "name": "Старший инженер-программист",
+  "employer": "Объединенное Кредитное Бюро",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140044879?tech_source=api"
+ },
+ {
+  "score": 45,
+  "hh_id": "139536227",
+  "name": "Lead AI Engineer (LLM / Python)",
+  "employer": "Джемтех",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/139536227?tech_source=api"
+ },
+ {
+  "score": 43,
+  "hh_id": "139307772",
+  "name": "Blockchain разработчик (Crypto / Fintech)",
+  "employer": "Bitbanker",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/139307772?tech_source=api"
+ },
+ {
+  "score": 43,
+  "hh_id": "139201995",
+  "name": "Python-разработчик",
+  "employer": "Rambler&Co",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/139201995?tech_source=api"
+ },
+ {
+  "score": 43,
+  "hh_id": "140257697",
+  "name": "Системный аналитик (Nova)",
+  "employer": "Orion soft",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140257697?tech_source=api"
+ },
+ {
+  "score": 43,
+  "hh_id": "140024680",
+  "name": "Сетевой инженер-аналитик (на стыке с ИБ)",
+  "employer": "RDP.RU",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140024680?tech_source=api"
+ },
+ {
+  "score": 42,
+  "hh_id": "136362662",
+  "name": "SRE-инженер (Middle/Senior)",
+  "employer": "Финфрейм",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/136362662?tech_source=api"
+ },
+ {
+  "score": 42,
+  "hh_id": "140130254",
+  "name": "Senior Python Developer (Django, DRF)",
+  "employer": "METASCAN",
+  "salary_from": 250000,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140130254?tech_source=api"
+ },
+ {
+  "score": 40,
+  "hh_id": "140301319",
+  "name": "Инженер по автотестированию C#, Возвраты продавца",
+  "employer": "Ozon",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140301319?tech_source=api"
+ },
+ {
+  "score": 40,
+  "hh_id": "139555179",
+  "name": "Разработчик AI решений",
+  "employer": "ТЕХНОНИКОЛЬ",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/139555179?tech_source=api"
+ },
+ {
+  "score": 40,
+  "hh_id": "140010304",
+  "name": "Инженер автоматизированного тестирования (Junior)",
+  "employer": "МТС",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140010304?tech_source=api"
+ },
+ {
+  "score": 40,
+  "hh_id": "136808224",
+  "name": "Senior Machine Learning Engineer / RecSys",
+  "employer": "Оператор Газпром ИД",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/136808224?tech_source=api"
+ },
+ {
+  "score": 40,
+  "hh_id": "138484786",
+  "name": "Научный сотрудник (Data Scientist)",
+  "employer": "ЦРТ | Группа компаний",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/138484786?tech_source=api"
+ },
+ {
+  "score": 40,
+  "hh_id": "136028884",
+  "name": "Senior Data scientist (Risk)",
+  "employer": "Мокка",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/136028884?tech_source=api"
+ },
+ {
+  "score": 40,
+  "hh_id": "140196148",
+  "name": "Администратор баз данных Oracle в Контур.Банк, middle+",
+  "employer": "Контур",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140196148?tech_source=api"
+ },
+ {
+  "score": 40,
+  "hh_id": "140196149",
+  "name": "Администратор баз данных Oracle в Контур.Банк, middle+",
+  "employer": "Контур",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140196149?tech_source=api"
+ },
+ {
+  "score": 40,
+  "hh_id": "139630279",
+  "name": "Аналитик данных",
+  "employer": "Лоция",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/139630279?tech_source=api"
+ },
+ {
+  "score": 39,
+  "hh_id": "139765253",
+  "name": "SRE Engineer (Middle/Junior++)",
+  "employer": "ТЛ Групп",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/139765253?tech_source=api"
+ },
+ {
+  "score": 39,
+  "hh_id": "140401507",
+  "name": "Python backend developer",
+  "employer": "AYA Group",
+  "salary_from": null,
+  "salary_to": null,
+  "url": "https://hh.ru/vacancy/140401507?tech_source=api"
+ }
+]

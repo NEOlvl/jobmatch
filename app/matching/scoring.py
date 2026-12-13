@@ -8,6 +8,15 @@ from dataclasses import dataclass, field
 
 STOP_WORD_PENALTY = 25
 LOW_SALARY_PENALTY = 30
+SENIOR_TITLE_PENALTY = 25
+MIDDLE_TITLE_PENALTY = 10
+JUNIOR_TITLE_BONUS = 15
+# требуемый опыт вакансии -> штраф (junior-профиль)
+EXPERIENCE_PENALTIES = {"between3And6": 30, "moreThan6": 55}
+
+SENIOR_TITLE_WORDS = ["senior", "lead", "ведущ", "руководит", "principal", "head", "старший", "chief", "middle+"]
+MIDDLE_TITLE_WORDS = ["middle"]
+JUNIOR_TITLE_WORDS = ["junior", "младш", "стажёр", "стажер", "trainee", "intern", "начинающ"]
 
 # Кириллические буквы-двойники латиницы: «1С» пишут то так, то эдак,
 # «python» в тексте может оказаться с кириллической «а» и т.п.
@@ -47,6 +56,7 @@ def score_vacancy(
     profile_skills: dict[str, float],
     stop_words: list[str],
     min_salary: int = 0,
+    experience: str | None = None,
 ) -> ScoreResult:
     text = f"{name}\n{description}".lower()
     skills_lower = {s.lower() for s in key_skills}
@@ -64,7 +74,25 @@ def score_vacancy(
             matched_text.append(skill)
 
     stop_hits = [w for w in stop_words if _contains(text, w.lower())]
-    penalty = STOP_WORD_PENALTY * len(stop_hits)
+    # стоп-слово в НАЗВАНИИ роли вдвое сильнее, чем в тексте описания
+    name_for_stops = name.lower()
+    penalty = sum(
+        STOP_WORD_PENALTY * (2 if _contains(name_for_stops, w.lower()) else 1)
+        for w in stop_hits
+    )
+
+    # уровень роли: senior-признаки в названии — штраф, junior-признаки — бонус
+    name_lower = name.lower()
+    senior_hits = [w for w in SENIOR_TITLE_WORDS if w in name_lower]
+    junior_hits = [w for w in JUNIOR_TITLE_WORDS if w in name_lower]
+    if senior_hits:
+        penalty += SENIOR_TITLE_PENALTY
+    elif any(w in name_lower for w in MIDDLE_TITLE_WORDS):
+        penalty += MIDDLE_TITLE_PENALTY
+    bonus = JUNIOR_TITLE_BONUS if junior_hits and not senior_hits else 0
+
+    exp_penalty = EXPERIENCE_PENALTIES.get(experience or "", 0)
+    penalty += exp_penalty
 
     best_salary = max((v for v in (salary_from, salary_to) if v), default=None)
     salary_ok: bool | None = None
@@ -73,7 +101,7 @@ def score_vacancy(
         if not salary_ok:
             penalty += LOW_SALARY_PENALTY
 
-    score = round(max(0.0, min(100.0, raw / max_weight * 100 - penalty)))
+    score = round(max(0.0, min(100.0, raw / max_weight * 100 + bonus - penalty)))
 
     reasons = []
     if matched_keys:
@@ -84,6 +112,12 @@ def score_vacancy(
         reasons.append(f"стоп-слово «{w}» (−{STOP_WORD_PENALTY})")
     if salary_ok is False:
         reasons.append(f"вилка ниже минимума (−{LOW_SALARY_PENALTY})")
+    if senior_hits:
+        reasons.append(f"senior-роль «{senior_hits[0]}» (−{SENIOR_TITLE_PENALTY})")
+    if junior_hits and not senior_hits:
+        reasons.append(f"junior-позиция (+{JUNIOR_TITLE_BONUS})")
+    if exp_penalty:
+        reasons.append(f"требуют опыт {experience} (−{exp_penalty})")
 
     return ScoreResult(
         score=score,

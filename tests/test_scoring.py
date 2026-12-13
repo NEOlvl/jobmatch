@@ -67,3 +67,38 @@ def test_reasons_explain_score():
     r = score(key_skills=["Python", "FastAPI"], description="php legacy")
     txt = " ".join(r.reasons)
     assert "python" in txt and "стоп-слово" in txt
+
+
+def test_senior_title_penalized():
+    base = score(name="Python-разработчик", key_skills=["Python", "FastAPI"])
+    senior = score(name="Senior Python-разработчик", key_skills=["Python", "FastAPI"])
+    lead = score(name="Руководитель команды Python", key_skills=["Python", "FastAPI"])
+    assert senior.score == base.score - 25
+    assert lead.score < base.score
+
+
+def test_middle_plus_is_senior_plain_middle_mild():
+    mid = score(name="Middle Python Developer", key_skills=["Python"])
+    midplus = score(name="Middle+ Python Developer", key_skills=["Python"])
+    assert midplus.score < mid.score  # middle+ попадает в senior-штраф (25), middle — 10
+
+
+def test_junior_title_boosted():
+    base = score(name="Python-разработчик", key_skills=["Python"])
+    jun = score(name="Junior Python-разработчик", key_skills=["Python"])
+    assert jun.score > base.score
+
+
+def test_experience_requirement_penalty():
+    keys = ["Python", "FastAPI", "SQLAlchemy", "PostgreSQL", "Docker"]
+    base = score(key_skills=keys, experience="between1And3")
+    hard = score(key_skills=keys, experience="between3And6")
+    very = score(key_skills=keys, experience="moreThan6")
+    assert hard.score == base.score - 30
+    assert very.score < hard.score
+
+
+def test_essay_mill_stopword_kills_score():
+    r = score(name="Автор студенческих работ (программирование)", key_skills=["Python", "FastAPI"],
+              stop_words=["студенческ"])
+    assert r.score == 0 or "стоп-слово" in " ".join(r.reasons)

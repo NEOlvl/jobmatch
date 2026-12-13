@@ -11,11 +11,11 @@ profiles:
   backend:
     title: "Python-разработчик"
     resume_file: resumes/1_Python_Backend_разработчик.txt
-    queries: ["Python backend", "FastAPI", "Python developer"]
+    queries: ["Python backend", "FastAPI", "Python developer", "ИИ-агенты Python", "LLM python", "Python junior", "AI-разработчик python", "Claude Code"]
     employment_form: [FULL]
     min_salary: 80000
     skills: {python: 10, fastapi: 8, sqlalchemy: 6, postgresql: 6, docker: 4, redis: 3, celery: 3, git: 2}
-    stop_words: ["1С", "php", "стажировка"]
+    stop_words: ["1С", "php", "стажировка", "студенческ", "преподаватель", "курьер", "бариста", "вожатый"]
   engineer:
     title: "Инженер-программист Python"
     resume_file: resumes/2_Инженер-программист_Python_PyQt.txt
