@@ -12,3 +12,5 @@ __pycache__/
 # токены и локальная бд
 .hh_token.json
 *.db
+top60.json
+*.tmp.json
