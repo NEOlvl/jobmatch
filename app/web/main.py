@@ -85,6 +85,7 @@ async def dashboard(
             profile_skills=prof.skills,
             stop_words=prof.stop_words,
             min_salary=prof.min_salary,
+            experience=v.experience,
         )
         if r.score < min_score:
             continue
